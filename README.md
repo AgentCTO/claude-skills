@@ -15,6 +15,7 @@ This repo follows the [Agent Skills open standard](https://github.com/agentskill
 | [brand-scout](skills/brand-scout/) | Scouts and secures your brand's digital presence -- domain names, social media handles, and branding direction. Includes scripts for name scoring, domain checking, and handle availability. |
 | [jest-test](skills/jest-test/) | Writes, reviews, and improves Jest tests following best practices for TypeScript and JavaScript. Covers matchers, async testing, mocking strategies, data-driven tests, and anti-pattern detection. |
 | [llms-txt](skills/llms-txt/) | Generates, validates, and optimizes llms.txt files that make websites and documentation LLM-friendly. Handles companion files (llms-full.txt, llms-small.txt) and strategic advice on implementation patterns. |
+| [incremental-writes](skills/incremental-writes/) | Decomposes large file writes into multiple targeted edits to avoid token overflows and opaque diffs. Enforces skeleton-first creation and StrReplace-only edits for existing files. |
 | [type-craft](skills/type-craft/) | Builds mathematically-grounded CSS typography and layout systems. Generates type scales, spacing tokens, font pairings, and accessible color schemes as production-ready custom properties. |
 
 ## Installation
